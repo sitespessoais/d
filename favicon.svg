@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Carta de amor">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d0033" />
+      <stop offset="100%" stop-color="#3a1060" />
+    </linearGradient>
+    <linearGradient id="cardG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f6ecff" />
+    </linearGradient>
+    <linearGradient id="flapG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c77dff" />
+      <stop offset="100%" stop-color="#9D4EDD" />
+    </linearGradient>
+    <linearGradient id="heartG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e0aaff" />
+      <stop offset="100%" stop-color="#9D4EDD" />
+    </linearGradient>
+  </defs>
+
+  <!-- fundo arredondado -->
+  <rect width="64" height="64" rx="14" fill="url(#bg)" />
+
+  <!-- carta saindo do envelope -->
+  <rect x="14" y="16" width="36" height="28" rx="2.5" fill="url(#cardG)" />
+
+  <!-- corpo do envelope -->
+  <path d="M10 26 L32 41 L54 26 L54 46 Q54 49 51 49 L13 49 Q10 49 10 46 Z" fill="url(#flapG)" />
+
+  <!-- aba do envelope -->
+  <path d="M10 26 Q10 23 13 23 L51 23 Q54 23 54 26 L32 41 Z" fill="#7b2cbf" />
+
+  <!-- coração -->
+  <path d="M32 38.5
+           C32 38.5 24.5 33.6 24.5 29.4
+           C24.5 26.6 26.6 24.8 28.9 24.8
+           C30.3 24.8 31.5 25.5 32 26.6
+           C32.5 25.5 33.7 24.8 35.1 24.8
+           C37.4 24.8 39.5 26.6 39.5 29.4
+           C39.5 33.6 32 38.5 32 38.5 Z" fill="url(#heartG)" />
+</svg>
